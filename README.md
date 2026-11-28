@@ -1,51 +1,23 @@
 # Olá! 
-🇧🇷 [Português](#português) | 🇺🇸 [English](#english)
 
----
+Mestrando em **Gestão de Políticas Públicas** na **USP** (PPG-GPP/EACH), bolsista CAPES, e bacharel em **Administração Pública** pela **UNILAB**.
 
-## Português
+**🔎 Pesquisa:** formação de agenda · agenda retórica presidencial · Mensagens ao Congresso · narrativas ambientais e clima (NPF) · popularidade presidencial
+**📄 Trabalhos recentes:** ANPOCS 2026 · ANPOCS 2025 · ENEPCP 2025
+**🛠️ Ferramentas:** R · Python · Excel · análise de conteúdo · análise de dados
+**🌐 Idiomas:** Português (nativo) · Inglês (C1) · Espanhol (fluente)
+**📫 Contato:** fs5732620@gmail.com · [LinkedIn](COLE_AQUI_O_LINK) · [Lattes](http://lattes.cnpq.br/9888982322556935)
 
-Mestrando em **Gestão de Políticas Públicas** na **Universidade de São Paulo (USP)**, foi bolsista CAPES, e bacharel em **Administração Pública** pela **Unilab**.
 
-### 🔎 Pesquisa
-- Formação de agenda e prioridades governamentais
-- Agenda retórica presidencial e Mensagens ao Congresso Nacional
-- Narrativas ambientais e mudanças climáticas (Narrative Policy Framework)
-- Popularidade presidencial
+🇺🇸 English version
 
-### 📄 Trabalhos recentes
-- ANPOCS 2026: *Agenda retórica e mudanças climáticas: como os presidentes brasileiros falam (ou ignoram) o problema nas Mensagens ao Congresso?*
-- ENEPCP 2025: Análise das Histórias sobre o Meio Ambiente nas Mensagens ao Congresso: Aplicação do Narrative Policy Framework
+Master's student in **Public Policy Management** at the **University of São Paulo** (CAPES scholarship holder), with a bachelor's in **Public Administration** from **UNILAB**.
 
-### 🛠️ Ferramentas
-R · Python · Excel · análise de conteúdo · análise de dados
+**🔎 Research:** agenda-setting · presidential rhetorical agenda · messages to Congress · environmental and climate narratives (NPF) · presidential approval
+**📄 Recent work:** ANPOCS 2026 · ANPOCS 2025 · ENEPCP 2025
+**🛠️ Tools:** R · Python · Excel · content analysis · data analysis
+**🌐 Languages:** Portuguese (native) · English (C1) · Spanish (fluent)
 
-### 🌐 Idiomas
-Português (nativo) · Inglês (C1, EF SET) · Espanhol (intermediário)
+ Antes de salvar, troque o "COLE_AQUI_O_LINK" pelo endereço do seu LinkedIn. O e-mail que coloquei é o que aparece no seu perfil.
 
----
-
-## English
-
-Master's student in **Public Policy Management** at the **University of São Paulo (USP)**, CAPES scholarship holder, with a bachelor's degree in **Public Administration** from **UNILAB**.
-
-### 🔎 Research
-- Agenda-setting and government priorities
-- Presidential rhetorical agenda and State of the Nation messages to Congress
-- Environmental and climate change narratives (Narrative Policy Framework)
-- Presidential approval
-
-### 📄 Recent work
-- ANPOCS 2026: rhetorical agenda and climate change in Brazilian presidential messages to Congress
-- ANPOCS 2025: NPF and the presidential agenda
-- ENEPCP 2025
-
-### 🛠️ Tools
-R · Python · Excel · content analysis · data analysis
-
-### 🌐 Languages
-Portuguese (native) · English (C1, EF SET) · Spanish (fluent)
-
----
-
-📫 [Currículo Lattes](http://lattes.cnpq.br/9888982322556935)
+Atenção a um detalhe: termine cada linha em negrito com dois espaços. Sem isso, o GitHub junta todas numa linha só.
